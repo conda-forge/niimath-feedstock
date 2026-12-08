@@ -20,7 +20,7 @@ requirements:
     - ${{ stdlib('c') }}
     - cmake >=3.16
     - ninja
-    - pkg-config
+    - pkgconf
   host:
     - if: osx
       then: llvm-openmp
